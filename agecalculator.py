@@ -48,19 +48,16 @@ header_label.pack(pady=10)
 input_frame = tk.Frame(root)
 input_frame.pack(pady=5)
 
-# Day
 day_label = tk.Label(input_frame, text="Day")
 day_label.grid(row=0, column=0, padx=5, pady=5)
 day_entry = tk.Entry(input_frame, width=5)
 day_entry.grid(row=1, column=0, padx=5, pady=5)
 
-# Month
 month_label = tk.Label(input_frame, text="Month")
 month_label.grid(row=0, column=1, padx=5, pady=5)
 month_entry = tk.Entry(input_frame, width=5)
 month_entry.grid(row=1, column=1, padx=5, pady=5)
 
-# Year
 year_label = tk.Label(input_frame, text="Year")
 year_label.grid(row=0, column=2, padx=5, pady=5)
 year_entry = tk.Entry(input_frame, width=8)
